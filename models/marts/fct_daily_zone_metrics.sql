@@ -6,9 +6,9 @@
 
 WITH jizdy AS (
     SELECT * FROM {{ ref('stg_nyc_yellow_taxi') }}
-)
+),
 
-WITH zony AS (
+zony AS (
     SELECT * FROM {{ ref('dim_zones') }}
 )
 
